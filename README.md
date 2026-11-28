@@ -82,7 +82,7 @@ Integration coverage: all three mixes, waiting room, real-time messages, two vot
 
 Browser smoke: three isolated browser contexts; shared discussion; both votes; final result; refresh recovery; mobile overflow check; no JavaScript page errors. Screenshots are written to ignored `test-results/`.
 
-**Observed locally:** 6 integration tests passed; browser smoke passed; Vite production build passed. The final npm audit (including development dependencies) reported zero known vulnerabilities at the time of the check. This is not a full security audit. Docker execution remains unverified.
+**Observed locally:** 6 integration tests passed; browser smoke passed; Vite production build passed. The final npm audit (including development dependencies) reported zero known vulnerabilities at the time of the check. This is not a full security audit.
 
 ## Repository map
 
@@ -93,5 +93,4 @@ frontend/src/style.css   Responsive interface
 config.yml               Experiment condition and timers
 Dockerfile / compose.yml One-command application + PostgreSQL
 ai_logs/assistance.md     Assistance record and disclosure limitation
-REVIEW_BEFORE_SUBMISSION.md Remaining candidate checks
 ```
