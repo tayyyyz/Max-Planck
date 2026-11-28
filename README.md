@@ -95,7 +95,3 @@ Dockerfile / compose.yml One-command application + PostgreSQL
 ai_logs/assistance.md     Assistance record and disclosure limitation
 REVIEW_BEFORE_SUBMISSION.md Remaining candidate checks
 ```
-
-## Before submission
-
-This is an AI-assisted implementation prepared for candidate review, not a claim that the candidate independently authored or understands it. Read the code, run Docker locally, verify every condition, and make your own decisions before sharing a repository. See `REVIEW_BEFORE_SUBMISSION.md` and `ai_logs/assistance.md`, especially the incomplete exact-model/prompt-export requirement. No repository has been published and no submission email has been sent.
