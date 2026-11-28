@@ -1,0 +1,6 @@
+experiment:
+  rounds: 2
+  discussion_seconds: 60
+  voting_seconds: 30
+  # Supported values: [human, human, human], [human, human, ai], [human, ai, ai]
+  participants: [human, ai, ai]
